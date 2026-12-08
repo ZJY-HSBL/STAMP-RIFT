@@ -3,18 +3,16 @@
 
 [中文说明](README.zh-CN.md)
 
-This repository implements an integrated multi-attribute decision framework for competency evaluation in complex emergency-management environments. The research combines systems-theoretic indicator construction, hesitant fuzzy information modeling, sparse criterion interaction learning, and robust TOPSIS ranking within one computational pipeline.
+STAMP-RIFT implements competency assessment for emergency management using STAMP-derived criteria, hesitant fuzzy scores, sparse criterion interactions and uncertainty-aware TOPSIS ranking.
 
-The framework contains four tightly coupled layers:
+The method has four steps:
 
 1. **STAMP-informed indicator construction** for structuring competency criteria from safety constraints, control structures, control actions, and feedback mechanisms.
 2. **Risk-adaptive hesitant fuzzy completion**, where each HFE receives a cell-specific completion coefficient according to its hesitation and the decision maker's risk preference.
 3. **Sparse 2-additive interaction capacity**, which preserves a target Shapley importance vector while identifying a parsimonious set of complementary or substitutive criterion interactions.
 4. **Robust TOPSIS ranking**, including Monte Carlo uncertainty propagation, score intervals, rank acceptability, mean rank, and pairwise superiority probabilities.
 
-## Research contributions
-
-The project focuses on the following methodological contributions:
+## Method components
 
 - a **cell-specific risk-adaptive HFE completion mechanism** that links local hesitation to decision risk preference;
 - a **sparse interaction construction strategy** for retaining interpretable criterion complementarity and redundancy while controlling interaction density;
